@@ -1,7 +1,7 @@
 # Girls-Paul
 Projet d'algo S1
 
-**Membres** : Paul Gomez, Alice Gatel, Margaux Guéroult, Caroline André*
+**Membres** : Paul Gomez, Alice Gatel, Margaux Guéroult, Caroline André
 
 **Rôles :**
 
