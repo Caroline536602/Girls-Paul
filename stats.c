@@ -1,18 +1,22 @@
-#pragma once
+// Responsable : Paul Gomez
+
 #include <stdio.h>
-#include <stdlib.h>
-#include "boissons.h"
+#include "stats.h"
 
-typedef struct {
+void initialiserStats(Stats *stats)
+{
+    stats->jour = 0;
 
-    int ventes[7][5];
-    int jour;
-} 
+    for (int j = 0; j < 7; j++) {
+        for (int i = 0; i < 5; i++) {
+            stats->ventes[j][i] = 0;
+        }
+    }
+}
 
-Stats;
-
-void initialiserStats(Stats *stats);
-void enregistrerVente(Stats *stats, int choix);
-void bilanJour(Stats stats, Boisson boissons[]);
-void bilanSemaine(Stats stats, Boisson boissons[]);
-void cloturerJournee(Stats *stats);
+void enregistrerVente(Stats *stats, int choix)
+{
+    if (choix >= 1 && choix <= 5) {
+        stats->ventes[stats->jour][choix - 1]++;
+    }
+}
