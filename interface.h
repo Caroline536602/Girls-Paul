@@ -13,3 +13,4 @@ int verifierCode(int code);
 void effectuerVente(Caisse *caisse, Boisson boissons[], Stats *stats);
 int menuProprietaire(Caisse *caisse, Boisson boissons[], Stats *stats, int code);
 void lancerDistributeur(void);
+
