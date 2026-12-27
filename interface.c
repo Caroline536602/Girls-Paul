@@ -83,4 +83,4 @@ void lancerDistributeur(void) {
         else printf("Choix invalide\n");
     }
 }
-}
+
