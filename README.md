@@ -6,7 +6,7 @@ Projet d'algo S1
 **Rôles :**
 
 -Chef de projet : Alice
--Responsable des envois : Caroline
+-Responsable des envois : Paul
 
 **Modules :**
 
