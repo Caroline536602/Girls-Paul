@@ -19,6 +19,8 @@ void enregistrerVente(Stats *stats, int choix)
     if (choix >= 1 && choix <= 5) {
         stats->ventes[stats->jour][choix - 1]++;
     }
+}
+
 void bilanJour(Stats stats, Boisson boissons[])
 {
     int total = 0;
@@ -54,6 +56,7 @@ void bilanSemaine(Stats stats, Boisson boissons[])
         }
 
         int recette = quantite * boissons[i].prix;
+
         total = total + recette;
 
         printf("%s : %d vente(s), %d,%02d EUR\n",
